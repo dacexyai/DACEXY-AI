@@ -1,0 +1,17 @@
+﻿.env
+.env.*
+!.env.example
+!.env.production.example
+node_modules/
+release/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

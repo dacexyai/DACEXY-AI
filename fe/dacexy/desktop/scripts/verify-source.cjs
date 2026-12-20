@@ -1,0 +1,47 @@
+"use strict";
+const fs = require("node:fs");
+const path = require("node:path");
+const root = path.resolve(__dirname, "..");
+// V3 layout: desktop lives at <pkg>/02-PRODUCTION-SOURCE/fe/dacexy/desktop;
+// the runtime lives at <pkg>/03-OPENCLAW-RUNTIME/inst2.
+const pkgRoot = path.resolve(root, "..", "..", "..");
+const releaseRoot = path.resolve(pkgRoot, "..");
+const runtimeDir = path.join(releaseRoot, "03-OPENCLAW-RUNTIME", "inst2");
+const read = (p) => fs.readFileSync(p, "utf8");
+const assert = (condition, message) => { if (!condition) throw new Error(message); };
+const pkg = JSON.parse(read(path.join(root, "package.json")));
+const lock = JSON.parse(read(path.join(root, "package-lock.json")));
+const main = read(path.join(root, "electron", "main.cjs"));
+const preload = read(path.join(root, "electron", "preload.cjs"));
+const app = read(path.join(root, "src", "App.tsx"));
+const installer = read(path.join(runtimeDir, "installer", "install.ps1"));
+const nsis = read(path.join(root, "installer.nsi"));
+
+assert(pkg.version === "1.1.3" && lock.version === "1.1.3", `Package and lock versions must match 1.1.2, got ${pkg.version}/${lock.version}`);
+assert(!JSON.stringify(lock).includes("europe-west4-npm.pkg.dev"), "Private npm cache URLs remain in package-lock");
+assert(!preload.includes("getGatewayCredentials") && !main.includes('ipcMain.handle("dacexy:openclaw-credentials"'), "Renderer credential bridge remains exposed");
+assert(main.includes('rpc("chat.abort"') && main.includes('rpc("exec.approval.resolve"'), "Gateway abort/approval RPC handlers are missing");
+assert(main.includes("operator.approvals") && main.includes('message.event === "exec.approval.requested"'), "Native exec approval event support is missing");
+assert(main.includes("127.0.0.1") && main.includes("only connects to the local OpenClaw Gateway"), "Gateway remote-host credential protection is missing");
+assert(main.includes('message.event === "agent"') && preload.includes("onProgress"), "Live Gateway progress event bridge is missing");
+// Installer security policy — must match the hardened 1.1.2 configuration.
+assert(installer.includes('"tools.exec.security", "allowlist"'), "Installer does not configure allowlist exec security");
+assert(installer.includes('"tools.exec.ask", "always"'), "Installer must require approval for every exec (ask=always)");
+assert(installer.includes('"tools.fs.workspaceOnly", "true"'), "Installer must keep filesystem workspace restriction enabled");
+assert(installer.includes('"tools.exec.host", "gateway"'), "Installer must keep gateway-hosted exec");
+assert(installer.includes('"plugins.entries.webhooks.enabled", "false"'), "webhooks plugin must stay disabled");
+assert(installer.includes('"tools.web.search.provider", "duckduckgo"') && installer.includes('"tools.web.search.enabled", "true"'), "DuckDuckGo provider selection missing");
+assert(installer.includes("candidateToken") && installer.includes("gateway.auth.token"), "Gateway token persistence check is missing");
+assert(!nsis.includes('File /r "${INST2DIR}\\installer\\*.*"'), "Duplicate NSIS runtime copy still present");
+assert(nsis.includes('!include "LogicLib.nsh"'), "NSIS LogicLib include is missing");
+assert(nsis.includes("03-OPENCLAW-RUNTIME"), "NSIS must reference the 03-OPENCLAW-RUNTIME payload");
+assert(!fs.existsSync(path.join(releaseRoot, "02-PRODUCTION-SOURCE", "inst2")), "Stale 02-PRODUCTION-SOURCE/inst2 copy must not ship");
+assert(fs.existsSync(path.join(root, "build", "icon.ico")), "NSIS icon is missing");
+assert(fs.existsSync(path.join(runtimeDir, "installer", "install.ps1")), "Runtime installer is missing");
+const skillsDir = path.join(runtimeDir, "installer", "skills");
+let count = 0;
+const walk = (dir) => { for (const item of fs.readdirSync(dir, { withFileTypes: true })) { const full = path.join(dir, item.name); if (item.isDirectory()) walk(full); else if (item.isFile() && item.name === "SKILL.md") count += 1; } };
+walk(skillsDir);
+assert(count === 126, `Expected exactly 126 bundled SKILL.md files, found ${count}`);
+console.log(`SOURCE CHECKS PASSED: version=${pkg.version}, skills=${count}, runtime=${path.basename(runtimeDir)}`);
+console.log("This is a static source check, not a Windows runtime or production certification.");

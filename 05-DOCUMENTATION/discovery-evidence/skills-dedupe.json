@@ -1,0 +1,1899 @@
+{
+ "groups": [
+  {
+   "base": "crm-assign-lead-to-rep",
+   "canonical": "crm-assign-lead-to-rep",
+   "dupes": [
+    "crm-assign-lead-to-rep-2",
+    "crm-assign-lead-to-rep-3",
+    "crm-assign-lead-to-rep-4",
+    "crm-assign-lead-to-rep-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-export-contacts-csv",
+   "canonical": "crm-export-contacts-csv",
+   "dupes": [
+    "crm-export-contacts-csv-2",
+    "crm-export-contacts-csv-3",
+    "crm-export-contacts-csv-4",
+    "crm-export-contacts-csv-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-find-stale-deals",
+   "canonical": "crm-find-stale-deals",
+   "dupes": [
+    "crm-find-stale-deals-2",
+    "crm-find-stale-deals-3",
+    "crm-find-stale-deals-4",
+    "crm-find-stale-deals-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-flag-churn-risk",
+   "canonical": "crm-flag-churn-risk",
+   "dupes": [
+    "crm-flag-churn-risk-2",
+    "crm-flag-churn-risk-3",
+    "crm-flag-churn-risk-4",
+    "crm-flag-churn-risk-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-import-contacts-csv",
+   "canonical": "crm-import-contacts-csv",
+   "dupes": [
+    "crm-import-contacts-csv-2",
+    "crm-import-contacts-csv-3",
+    "crm-import-contacts-csv-4",
+    "crm-import-contacts-csv-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-log-call-notes",
+   "canonical": "crm-log-call-notes",
+   "dupes": [
+    "crm-log-call-notes-2",
+    "crm-log-call-notes-3",
+    "crm-log-call-notes-4",
+    "crm-log-call-notes-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-log-lead",
+   "canonical": "crm-log-lead",
+   "dupes": [
+    "crm-log-lead-2",
+    "crm-log-lead-3",
+    "crm-log-lead-4",
+    "crm-log-lead-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-merge-duplicate-contacts",
+   "canonical": "crm-merge-duplicate-contacts",
+   "dupes": [
+    "crm-merge-duplicate-contacts-2",
+    "crm-merge-duplicate-contacts-3",
+    "crm-merge-duplicate-contacts-4",
+    "crm-merge-duplicate-contacts-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-move-deal-stage",
+   "canonical": "crm-move-deal-stage",
+   "dupes": [
+    "crm-move-deal-stage-2",
+    "crm-move-deal-stage-3",
+    "crm-move-deal-stage-4",
+    "crm-move-deal-stage-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-score-lead",
+   "canonical": "crm-score-lead",
+   "dupes": [
+    "crm-score-lead-2",
+    "crm-score-lead-3",
+    "crm-score-lead-4",
+    "crm-score-lead-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-segment-customers-by-value",
+   "canonical": "crm-segment-customers-by-value",
+   "dupes": [
+    "crm-segment-customers-by-value-2",
+    "crm-segment-customers-by-value-3",
+    "crm-segment-customers-by-value-4",
+    "crm-segment-customers-by-value-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-set-follow-up-reminder",
+   "canonical": "crm-set-follow-up-reminder",
+   "dupes": [
+    "crm-set-follow-up-reminder-2",
+    "crm-set-follow-up-reminder-3",
+    "crm-set-follow-up-reminder-4",
+    "crm-set-follow-up-reminder-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-summarize-account-history",
+   "canonical": "crm-summarize-account-history",
+   "dupes": [
+    "crm-summarize-account-history-2",
+    "crm-summarize-account-history-3",
+    "crm-summarize-account-history-4",
+    "crm-summarize-account-history-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-tag-customer",
+   "canonical": "crm-tag-customer",
+   "dupes": [
+    "crm-tag-customer-2",
+    "crm-tag-customer-3",
+    "crm-tag-customer-4",
+    "crm-tag-customer-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "crm-update-contact",
+   "canonical": "crm-update-contact",
+   "dupes": [
+    "crm-update-contact-2",
+    "crm-update-contact-3",
+    "crm-update-contact-4",
+    "crm-update-contact-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "ecommerce-apply-promo-to-cart",
+   "canonical": "ecommerce-apply-promo-to-cart",
+   "dupes": [
+    "ecommerce-apply-promo-to-cart-2",
+    "ecommerce-apply-promo-to-cart-3",
+    "ecommerce-apply-promo-to-cart-4",
+    "ecommerce-apply-promo-to-cart-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "ecommerce-calculate-shipping-cost",
+   "canonical": "ecommerce-calculate-shipping-cost",
+   "dupes": [
+    "ecommerce-calculate-shipping-cost-2",
+    "ecommerce-calculate-shipping-cost-3",
+    "ecommerce-calculate-shipping-cost-4",
+    "ecommerce-calculate-shipping-cost-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "ecommerce-draft-abandoned-cart-email",
+   "canonical": "ecommerce-draft-abandoned-cart-email",
+   "dupes": [
+    "ecommerce-draft-abandoned-cart-email-2",
+    "ecommerce-draft-abandoned-cart-email-3",
+    "ecommerce-draft-abandoned-cart-email-4",
+    "ecommerce-draft-abandoned-cart-email-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "ecommerce-draft-product-description",
+   "canonical": "ecommerce-draft-product-description",
+   "dupes": [
+    "ecommerce-draft-product-description-2",
+    "ecommerce-draft-product-description-3",
+    "ecommerce-draft-product-description-4",
+    "ecommerce-draft-product-description-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "ecommerce-flag-low-stock-sku",
+   "canonical": "ecommerce-flag-low-stock-sku",
+   "dupes": [
+    "ecommerce-flag-low-stock-sku-2",
+    "ecommerce-flag-low-stock-sku-3",
+    "ecommerce-flag-low-stock-sku-4",
+    "ecommerce-flag-low-stock-sku-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "ecommerce-process-return-request",
+   "canonical": "ecommerce-process-return-request",
+   "dupes": [
+    "ecommerce-process-return-request-2",
+    "ecommerce-process-return-request-3",
+    "ecommerce-process-return-request-4",
+    "ecommerce-process-return-request-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "ecommerce-summarize-sales-by-product",
+   "canonical": "ecommerce-summarize-sales-by-product",
+   "dupes": [
+    "ecommerce-summarize-sales-by-product-2",
+    "ecommerce-summarize-sales-by-product-3",
+    "ecommerce-summarize-sales-by-product-4",
+    "ecommerce-summarize-sales-by-product-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "ecommerce-sync-inventory-across-channels",
+   "canonical": "ecommerce-sync-inventory-across-channels",
+   "dupes": [
+    "ecommerce-sync-inventory-across-channels-2",
+    "ecommerce-sync-inventory-across-channels-3",
+    "ecommerce-sync-inventory-across-channels-4",
+    "ecommerce-sync-inventory-across-channels-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "ecommerce-track-order-status",
+   "canonical": "ecommerce-track-order-status",
+   "dupes": [
+    "ecommerce-track-order-status-2",
+    "ecommerce-track-order-status-3",
+    "ecommerce-track-order-status-4",
+    "ecommerce-track-order-status-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "ecommerce-update-product-listing",
+   "canonical": "ecommerce-update-product-listing",
+   "dupes": [
+    "ecommerce-update-product-listing-2",
+    "ecommerce-update-product-listing-3",
+    "ecommerce-update-product-listing-4",
+    "ecommerce-update-product-listing-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-build-simple-financial-model",
+   "canonical": "finance-build-simple-financial-model",
+   "dupes": [
+    "finance-build-simple-financial-model-2",
+    "finance-build-simple-financial-model-3",
+    "finance-build-simple-financial-model-4",
+    "finance-build-simple-financial-model-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-calculate-break-even-point",
+   "canonical": "finance-calculate-break-even-point",
+   "dupes": [
+    "finance-calculate-break-even-point-2",
+    "finance-calculate-break-even-point-3",
+    "finance-calculate-break-even-point-4",
+    "finance-calculate-break-even-point-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-calculate-burn-rate",
+   "canonical": "finance-calculate-burn-rate",
+   "dupes": [
+    "finance-calculate-burn-rate-2",
+    "finance-calculate-burn-rate-3",
+    "finance-calculate-burn-rate-4",
+    "finance-calculate-burn-rate-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-categorize-expense",
+   "canonical": "finance-categorize-expense",
+   "dupes": [
+    "finance-categorize-expense-2",
+    "finance-categorize-expense-3",
+    "finance-categorize-expense-4",
+    "finance-categorize-expense-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-draft-investor-update",
+   "canonical": "finance-draft-investor-update",
+   "dupes": [
+    "finance-draft-investor-update-2",
+    "finance-draft-investor-update-3",
+    "finance-draft-investor-update-4",
+    "finance-draft-investor-update-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-estimate-quarterly-tax",
+   "canonical": "finance-estimate-quarterly-tax",
+   "dupes": [
+    "finance-estimate-quarterly-tax-2",
+    "finance-estimate-quarterly-tax-3",
+    "finance-estimate-quarterly-tax-4",
+    "finance-estimate-quarterly-tax-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-flag-unusual-transaction",
+   "canonical": "finance-flag-unusual-transaction",
+   "dupes": [
+    "finance-flag-unusual-transaction-2",
+    "finance-flag-unusual-transaction-3",
+    "finance-flag-unusual-transaction-4",
+    "finance-flag-unusual-transaction-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-forecast-cash-flow",
+   "canonical": "finance-forecast-cash-flow",
+   "dupes": [
+    "finance-forecast-cash-flow-2",
+    "finance-forecast-cash-flow-3",
+    "finance-forecast-cash-flow-4",
+    "finance-forecast-cash-flow-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-generate-p&l-summary",
+   "canonical": "finance-generate-p&l-summary",
+   "dupes": [
+    "finance-generate-p&l-summary-2",
+    "finance-generate-p&l-summary-3",
+    "finance-generate-p&l-summary-4",
+    "finance-generate-p&l-summary-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-prepare-expense-report",
+   "canonical": "finance-prepare-expense-report",
+   "dupes": [
+    "finance-prepare-expense-report-2",
+    "finance-prepare-expense-report-3",
+    "finance-prepare-expense-report-4",
+    "finance-prepare-expense-report-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-reconcile-bank-statement",
+   "canonical": "finance-reconcile-bank-statement",
+   "dupes": [
+    "finance-reconcile-bank-statement-2",
+    "finance-reconcile-bank-statement-3",
+    "finance-reconcile-bank-statement-4",
+    "finance-reconcile-bank-statement-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-summarize-monthly-spend-by-category",
+   "canonical": "finance-summarize-monthly-spend-by-category",
+   "dupes": [
+    "finance-summarize-monthly-spend-by-category-2",
+    "finance-summarize-monthly-spend-by-category-3",
+    "finance-summarize-monthly-spend-by-category-4",
+    "finance-summarize-monthly-spend-by-category-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-track-accounts-payable",
+   "canonical": "finance-track-accounts-payable",
+   "dupes": [
+    "finance-track-accounts-payable-2",
+    "finance-track-accounts-payable-3",
+    "finance-track-accounts-payable-4",
+    "finance-track-accounts-payable-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-track-accounts-receivable",
+   "canonical": "finance-track-accounts-receivable",
+   "dupes": [
+    "finance-track-accounts-receivable-2",
+    "finance-track-accounts-receivable-3",
+    "finance-track-accounts-receivable-4",
+    "finance-track-accounts-receivable-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "finance-track-budget-vs-actual",
+   "canonical": "finance-track-budget-vs-actual",
+   "dupes": [
+    "finance-track-budget-vs-actual-2",
+    "finance-track-budget-vs-actual-3",
+    "finance-track-budget-vs-actual-4",
+    "finance-track-budget-vs-actual-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "hr-calculate-payroll-summary",
+   "canonical": "hr-calculate-payroll-summary",
+   "dupes": [
+    "hr-calculate-payroll-summary-2",
+    "hr-calculate-payroll-summary-3",
+    "hr-calculate-payroll-summary-4",
+    "hr-calculate-payroll-summary-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "hr-draft-job-posting",
+   "canonical": "hr-draft-job-posting",
+   "dupes": [
+    "hr-draft-job-posting-2",
+    "hr-draft-job-posting-3",
+    "hr-draft-job-posting-4",
+    "hr-draft-job-posting-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "hr-draft-offer-letter",
+   "canonical": "hr-draft-offer-letter",
+   "dupes": [
+    "hr-draft-offer-letter-2",
+    "hr-draft-offer-letter-3",
+    "hr-draft-offer-letter-4",
+    "hr-draft-offer-letter-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "hr-draft-performance-review-notes",
+   "canonical": "hr-draft-performance-review-notes",
+   "dupes": [
+    "hr-draft-performance-review-notes-2",
+    "hr-draft-performance-review-notes-3",
+    "hr-draft-performance-review-notes-4",
+    "hr-draft-performance-review-notes-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "hr-draft-termination-checklist",
+   "canonical": "hr-draft-termination-checklist",
+   "dupes": [
+    "hr-draft-termination-checklist-2",
+    "hr-draft-termination-checklist-3",
+    "hr-draft-termination-checklist-4",
+    "hr-draft-termination-checklist-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "hr-onboard-checklist",
+   "canonical": "hr-onboard-checklist",
+   "dupes": [
+    "hr-onboard-checklist-2",
+    "hr-onboard-checklist-3",
+    "hr-onboard-checklist-4",
+    "hr-onboard-checklist-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "hr-schedule-interview",
+   "canonical": "hr-schedule-interview",
+   "dupes": [
+    "hr-schedule-interview-2",
+    "hr-schedule-interview-3",
+    "hr-schedule-interview-4",
+    "hr-schedule-interview-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "hr-screen-resume-summary",
+   "canonical": "hr-screen-resume-summary",
+   "dupes": [
+    "hr-screen-resume-summary-2",
+    "hr-screen-resume-summary-3",
+    "hr-screen-resume-summary-4",
+    "hr-screen-resume-summary-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "hr-track-pto-request",
+   "canonical": "hr-track-pto-request",
+   "dupes": [
+    "hr-track-pto-request-2",
+    "hr-track-pto-request-3",
+    "hr-track-pto-request-4",
+    "hr-track-pto-request-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "hr-update-employee-handbook-note",
+   "canonical": "hr-update-employee-handbook-note",
+   "dupes": [
+    "hr-update-employee-handbook-note-2",
+    "hr-update-employee-handbook-note-3",
+    "hr-update-employee-handbook-note-4",
+    "hr-update-employee-handbook-note-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-apply-discount-to-invoice",
+   "canonical": "invoicing-apply-discount-to-invoice",
+   "dupes": [
+    "invoicing-apply-discount-to-invoice-2",
+    "invoicing-apply-discount-to-invoice-3",
+    "invoicing-apply-discount-to-invoice-4",
+    "invoicing-apply-discount-to-invoice-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-apply-late-fee",
+   "canonical": "invoicing-apply-late-fee",
+   "dupes": [
+    "invoicing-apply-late-fee-2",
+    "invoicing-apply-late-fee-3",
+    "invoicing-apply-late-fee-4",
+    "invoicing-apply-late-fee-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-bulk-invoice-customers",
+   "canonical": "invoicing-bulk-invoice-customers",
+   "dupes": [
+    "invoicing-bulk-invoice-customers-2",
+    "invoicing-bulk-invoice-customers-3",
+    "invoicing-bulk-invoice-customers-4",
+    "invoicing-bulk-invoice-customers-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-calculate-overdue-balance",
+   "canonical": "invoicing-calculate-overdue-balance",
+   "dupes": [
+    "invoicing-calculate-overdue-balance-2",
+    "invoicing-calculate-overdue-balance-3",
+    "invoicing-calculate-overdue-balance-4",
+    "invoicing-calculate-overdue-balance-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-create-invoice",
+   "canonical": "invoicing-create-invoice",
+   "dupes": [
+    "invoicing-create-invoice-2",
+    "invoicing-create-invoice-3",
+    "invoicing-create-invoice-4",
+    "invoicing-create-invoice-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-email-invoice-pdf",
+   "canonical": "invoicing-email-invoice-pdf",
+   "dupes": [
+    "invoicing-email-invoice-pdf-2",
+    "invoicing-email-invoice-pdf-3",
+    "invoicing-email-invoice-pdf-4",
+    "invoicing-email-invoice-pdf-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-export-invoices-to-csv",
+   "canonical": "invoicing-export-invoices-to-csv",
+   "dupes": [
+    "invoicing-export-invoices-to-csv-2",
+    "invoicing-export-invoices-to-csv-3",
+    "invoicing-export-invoices-to-csv-4",
+    "invoicing-export-invoices-to-csv-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-generate-credit-note",
+   "canonical": "invoicing-generate-credit-note",
+   "dupes": [
+    "invoicing-generate-credit-note-2",
+    "invoicing-generate-credit-note-3",
+    "invoicing-generate-credit-note-4",
+    "invoicing-generate-credit-note-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-generate-recurring-invoice",
+   "canonical": "invoicing-generate-recurring-invoice",
+   "dupes": [
+    "invoicing-generate-recurring-invoice-2",
+    "invoicing-generate-recurring-invoice-3",
+    "invoicing-generate-recurring-invoice-4",
+    "invoicing-generate-recurring-invoice-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-generate-tax-summary",
+   "canonical": "invoicing-generate-tax-summary",
+   "dupes": [
+    "invoicing-generate-tax-summary-2",
+    "invoicing-generate-tax-summary-3",
+    "invoicing-generate-tax-summary-4",
+    "invoicing-generate-tax-summary-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-mark-invoice-paid",
+   "canonical": "invoicing-mark-invoice-paid",
+   "dupes": [
+    "invoicing-mark-invoice-paid-2",
+    "invoicing-mark-invoice-paid-3",
+    "invoicing-mark-invoice-paid-4",
+    "invoicing-mark-invoice-paid-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-match-payment-to-invoice",
+   "canonical": "invoicing-match-payment-to-invoice",
+   "dupes": [
+    "invoicing-match-payment-to-invoice-2",
+    "invoicing-match-payment-to-invoice-3",
+    "invoicing-match-payment-to-invoice-4",
+    "invoicing-match-payment-to-invoice-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-reconcile-invoice-ledger",
+   "canonical": "invoicing-reconcile-invoice-ledger",
+   "dupes": [
+    "invoicing-reconcile-invoice-ledger-2",
+    "invoicing-reconcile-invoice-ledger-3",
+    "invoicing-reconcile-invoice-ledger-4",
+    "invoicing-reconcile-invoice-ledger-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-send-invoice-reminder",
+   "canonical": "invoicing-send-invoice-reminder",
+   "dupes": [
+    "invoicing-send-invoice-reminder-2",
+    "invoicing-send-invoice-reminder-3",
+    "invoicing-send-invoice-reminder-4",
+    "invoicing-send-invoice-reminder-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "invoicing-void-invoice",
+   "canonical": "invoicing-void-invoice",
+   "dupes": [
+    "invoicing-void-invoice-2",
+    "invoicing-void-invoice-3",
+    "invoicing-void-invoice-4",
+    "invoicing-void-invoice-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "legal_admin-draft-basic-service-agreement-outline",
+   "canonical": "legal_admin-draft-basic-service-agreement-outline",
+   "dupes": [
+    "legal_admin-draft-basic-service-agreement-outline-2",
+    "legal_admin-draft-basic-service-agreement-outline-3",
+    "legal_admin-draft-basic-service-agreement-outline-4",
+    "legal_admin-draft-basic-service-agreement-outline-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "legal_admin-draft-data-request-response-template",
+   "canonical": "legal_admin-draft-data-request-response-template",
+   "dupes": [
+    "legal_admin-draft-data-request-response-template-2",
+    "legal_admin-draft-data-request-response-template-3",
+    "legal_admin-draft-data-request-response-template-4",
+    "legal_admin-draft-data-request-response-template-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "legal_admin-draft-nda-summary-review",
+   "canonical": "legal_admin-draft-nda-summary-review",
+   "dupes": [
+    "legal_admin-draft-nda-summary-review-2",
+    "legal_admin-draft-nda-summary-review-3",
+    "legal_admin-draft-nda-summary-review-4",
+    "legal_admin-draft-nda-summary-review-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "legal_admin-log-compliance-checklist-item",
+   "canonical": "legal_admin-log-compliance-checklist-item",
+   "dupes": [
+    "legal_admin-log-compliance-checklist-item-2",
+    "legal_admin-log-compliance-checklist-item-3",
+    "legal_admin-log-compliance-checklist-item-4",
+    "legal_admin-log-compliance-checklist-item-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "legal_admin-summarize-contract-key-terms",
+   "canonical": "legal_admin-summarize-contract-key-terms",
+   "dupes": [
+    "legal_admin-summarize-contract-key-terms-2",
+    "legal_admin-summarize-contract-key-terms-3",
+    "legal_admin-summarize-contract-key-terms-4",
+    "legal_admin-summarize-contract-key-terms-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "legal_admin-track-contract-renewal-date",
+   "canonical": "legal_admin-track-contract-renewal-date",
+   "dupes": [
+    "legal_admin-track-contract-renewal-date-2",
+    "legal_admin-track-contract-renewal-date-3",
+    "legal_admin-track-contract-renewal-date-4",
+    "legal_admin-track-contract-renewal-date-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-analyze-campaign-performance",
+   "canonical": "marketing-analyze-campaign-performance",
+   "dupes": [
+    "marketing-analyze-campaign-performance-2",
+    "marketing-analyze-campaign-performance-3",
+    "marketing-analyze-campaign-performance-4",
+    "marketing-analyze-campaign-performance-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-create-promo-discount-code",
+   "canonical": "marketing-create-promo-discount-code",
+   "dupes": [
+    "marketing-create-promo-discount-code-2",
+    "marketing-create-promo-discount-code-3",
+    "marketing-create-promo-discount-code-4",
+    "marketing-create-promo-discount-code-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-draft-press-release",
+   "canonical": "marketing-draft-press-release",
+   "dupes": [
+    "marketing-draft-press-release-2",
+    "marketing-draft-press-release-3",
+    "marketing-draft-press-release-4",
+    "marketing-draft-press-release-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-draft-product-launch-plan",
+   "canonical": "marketing-draft-product-launch-plan",
+   "dupes": [
+    "marketing-draft-product-launch-plan-2",
+    "marketing-draft-product-launch-plan-3",
+    "marketing-draft-product-launch-plan-4",
+    "marketing-draft-product-launch-plan-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-draft-social-post",
+   "canonical": "marketing-draft-social-post",
+   "dupes": [
+    "marketing-draft-social-post-2",
+    "marketing-draft-social-post-3",
+    "marketing-draft-social-post-4",
+    "marketing-draft-social-post-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-generate-ad-copy-variants",
+   "canonical": "marketing-generate-ad-copy-variants",
+   "dupes": [
+    "marketing-generate-ad-copy-variants-2",
+    "marketing-generate-ad-copy-variants-3",
+    "marketing-generate-ad-copy-variants-4",
+    "marketing-generate-ad-copy-variants-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-plan-content-calendar",
+   "canonical": "marketing-plan-content-calendar",
+   "dupes": [
+    "marketing-plan-content-calendar-2",
+    "marketing-plan-content-calendar-3",
+    "marketing-plan-content-calendar-4",
+    "marketing-plan-content-calendar-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-plan-webinar-agenda",
+   "canonical": "marketing-plan-webinar-agenda",
+   "dupes": [
+    "marketing-plan-webinar-agenda-2",
+    "marketing-plan-webinar-agenda-3",
+    "marketing-plan-webinar-agenda-4",
+    "marketing-plan-webinar-agenda-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-schedule-newsletter",
+   "canonical": "marketing-schedule-newsletter",
+   "dupes": [
+    "marketing-schedule-newsletter-2",
+    "marketing-schedule-newsletter-3",
+    "marketing-schedule-newsletter-4",
+    "marketing-schedule-newsletter-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-segment-email-list",
+   "canonical": "marketing-segment-email-list",
+   "dupes": [
+    "marketing-segment-email-list-2",
+    "marketing-segment-email-list-3",
+    "marketing-segment-email-list-4",
+    "marketing-segment-email-list-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-suggest-seo-keywords",
+   "canonical": "marketing-suggest-seo-keywords",
+   "dupes": [
+    "marketing-suggest-seo-keywords-2",
+    "marketing-suggest-seo-keywords-3",
+    "marketing-suggest-seo-keywords-4",
+    "marketing-suggest-seo-keywords-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-summarize-competitor-marketing",
+   "canonical": "marketing-summarize-competitor-marketing",
+   "dupes": [
+    "marketing-summarize-competitor-marketing-2",
+    "marketing-summarize-competitor-marketing-3",
+    "marketing-summarize-competitor-marketing-4",
+    "marketing-summarize-competitor-marketing-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-write-customer-testimonial-request",
+   "canonical": "marketing-write-customer-testimonial-request",
+   "dupes": [
+    "marketing-write-customer-testimonial-request-2",
+    "marketing-write-customer-testimonial-request-3",
+    "marketing-write-customer-testimonial-request-4",
+    "marketing-write-customer-testimonial-request-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-write-email-campaign",
+   "canonical": "marketing-write-email-campaign",
+   "dupes": [
+    "marketing-write-email-campaign-2",
+    "marketing-write-email-campaign-3",
+    "marketing-write-email-campaign-4",
+    "marketing-write-email-campaign-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "marketing-write-landing-page-copy",
+   "canonical": "marketing-write-landing-page-copy",
+   "dupes": [
+    "marketing-write-landing-page-copy-2",
+    "marketing-write-landing-page-copy-3",
+    "marketing-write-landing-page-copy-4",
+    "marketing-write-landing-page-copy-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-assign-task-to-team-member",
+   "canonical": "operations-assign-task-to-team-member",
+   "dupes": [
+    "operations-assign-task-to-team-member-2",
+    "operations-assign-task-to-team-member-3",
+    "operations-assign-task-to-team-member-4",
+    "operations-assign-task-to-team-member-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-audit-process-checklist",
+   "canonical": "operations-audit-process-checklist",
+   "dupes": [
+    "operations-audit-process-checklist-2",
+    "operations-audit-process-checklist-3",
+    "operations-audit-process-checklist-4",
+    "operations-audit-process-checklist-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-coordinate-shipment-tracking",
+   "canonical": "operations-coordinate-shipment-tracking",
+   "dupes": [
+    "operations-coordinate-shipment-tracking-2",
+    "operations-coordinate-shipment-tracking-3",
+    "operations-coordinate-shipment-tracking-4",
+    "operations-coordinate-shipment-tracking-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-draft-policy-update-memo",
+   "canonical": "operations-draft-policy-update-memo",
+   "dupes": [
+    "operations-draft-policy-update-memo-2",
+    "operations-draft-policy-update-memo-3",
+    "operations-draft-policy-update-memo-4",
+    "operations-draft-policy-update-memo-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-draft-sop-document",
+   "canonical": "operations-draft-sop-document",
+   "dupes": [
+    "operations-draft-sop-document-2",
+    "operations-draft-sop-document-3",
+    "operations-draft-sop-document-4",
+    "operations-draft-sop-document-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-draft-vendor-email",
+   "canonical": "operations-draft-vendor-email",
+   "dupes": [
+    "operations-draft-vendor-email-2",
+    "operations-draft-vendor-email-3",
+    "operations-draft-vendor-email-4",
+    "operations-draft-vendor-email-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-generate-status-report",
+   "canonical": "operations-generate-status-report",
+   "dupes": [
+    "operations-generate-status-report-2",
+    "operations-generate-status-report-3",
+    "operations-generate-status-report-4",
+    "operations-generate-status-report-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-log-incident-report",
+   "canonical": "operations-log-incident-report",
+   "dupes": [
+    "operations-log-incident-report-2",
+    "operations-log-incident-report-3",
+    "operations-log-incident-report-4",
+    "operations-log-incident-report-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-manage-inventory-count",
+   "canonical": "operations-manage-inventory-count",
+   "dupes": [
+    "operations-manage-inventory-count-2",
+    "operations-manage-inventory-count-3",
+    "operations-manage-inventory-count-4",
+    "operations-manage-inventory-count-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-onboard-new-employee-checklist",
+   "canonical": "operations-onboard-new-employee-checklist",
+   "dupes": [
+    "operations-onboard-new-employee-checklist-2",
+    "operations-onboard-new-employee-checklist-3",
+    "operations-onboard-new-employee-checklist-4",
+    "operations-onboard-new-employee-checklist-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-plan-weekly-team-standup-agenda",
+   "canonical": "operations-plan-weekly-team-standup-agenda",
+   "dupes": [
+    "operations-plan-weekly-team-standup-agenda-2",
+    "operations-plan-weekly-team-standup-agenda-3",
+    "operations-plan-weekly-team-standup-agenda-4",
+    "operations-plan-weekly-team-standup-agenda-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-reorder-low-stock-item",
+   "canonical": "operations-reorder-low-stock-item",
+   "dupes": [
+    "operations-reorder-low-stock-item-2",
+    "operations-reorder-low-stock-item-3",
+    "operations-reorder-low-stock-item-4",
+    "operations-reorder-low-stock-item-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-schedule-team-meeting",
+   "canonical": "operations-schedule-team-meeting",
+   "dupes": [
+    "operations-schedule-team-meeting-2",
+    "operations-schedule-team-meeting-3",
+    "operations-schedule-team-meeting-4",
+    "operations-schedule-team-meeting-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-track-kpi-dashboard-update",
+   "canonical": "operations-track-kpi-dashboard-update",
+   "dupes": [
+    "operations-track-kpi-dashboard-update-2",
+    "operations-track-kpi-dashboard-update-3",
+    "operations-track-kpi-dashboard-update-4",
+    "operations-track-kpi-dashboard-update-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "operations-track-project-milestone",
+   "canonical": "operations-track-project-milestone",
+   "dupes": [
+    "operations-track-project-milestone-2",
+    "operations-track-project-milestone-3",
+    "operations-track-project-milestone-4",
+    "operations-track-project-milestone-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-build-sales-proposal",
+   "canonical": "sales-build-sales-proposal",
+   "dupes": [
+    "sales-build-sales-proposal-2",
+    "sales-build-sales-proposal-3",
+    "sales-build-sales-proposal-4",
+    "sales-build-sales-proposal-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-build-sales-sequence",
+   "canonical": "sales-build-sales-sequence",
+   "dupes": [
+    "sales-build-sales-sequence-2",
+    "sales-build-sales-sequence-3",
+    "sales-build-sales-sequence-4",
+    "sales-build-sales-sequence-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-calculate-deal-discount",
+   "canonical": "sales-calculate-deal-discount",
+   "dupes": [
+    "sales-calculate-deal-discount-2",
+    "sales-calculate-deal-discount-3",
+    "sales-calculate-deal-discount-4",
+    "sales-calculate-deal-discount-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-compare-competitor-pricing",
+   "canonical": "sales-compare-competitor-pricing",
+   "dupes": [
+    "sales-compare-competitor-pricing-2",
+    "sales-compare-competitor-pricing-3",
+    "sales-compare-competitor-pricing-4",
+    "sales-compare-competitor-pricing-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-draft-cold-outreach-email",
+   "canonical": "sales-draft-cold-outreach-email",
+   "dupes": [
+    "sales-draft-cold-outreach-email-2",
+    "sales-draft-cold-outreach-email-3",
+    "sales-draft-cold-outreach-email-4",
+    "sales-draft-cold-outreach-email-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-draft-contract-summary",
+   "canonical": "sales-draft-contract-summary",
+   "dupes": [
+    "sales-draft-contract-summary-2",
+    "sales-draft-contract-summary-3",
+    "sales-draft-contract-summary-4",
+    "sales-draft-contract-summary-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-draft-renewal-email",
+   "canonical": "sales-draft-renewal-email",
+   "dupes": [
+    "sales-draft-renewal-email-2",
+    "sales-draft-renewal-email-3",
+    "sales-draft-renewal-email-4",
+    "sales-draft-renewal-email-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-follow-up-on-quote",
+   "canonical": "sales-follow-up-on-quote",
+   "dupes": [
+    "sales-follow-up-on-quote-2",
+    "sales-follow-up-on-quote-3",
+    "sales-follow-up-on-quote-4",
+    "sales-follow-up-on-quote-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-forecast-pipeline-revenue",
+   "canonical": "sales-forecast-pipeline-revenue",
+   "dupes": [
+    "sales-forecast-pipeline-revenue-2",
+    "sales-forecast-pipeline-revenue-3",
+    "sales-forecast-pipeline-revenue-4",
+    "sales-forecast-pipeline-revenue-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-identify-upsell-opportunity",
+   "canonical": "sales-identify-upsell-opportunity",
+   "dupes": [
+    "sales-identify-upsell-opportunity-2",
+    "sales-identify-upsell-opportunity-3",
+    "sales-identify-upsell-opportunity-4",
+    "sales-identify-upsell-opportunity-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-log-objection-handling-notes",
+   "canonical": "sales-log-objection-handling-notes",
+   "dupes": [
+    "sales-log-objection-handling-notes-2",
+    "sales-log-objection-handling-notes-3",
+    "sales-log-objection-handling-notes-4",
+    "sales-log-objection-handling-notes-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-prepare-sales-call-brief",
+   "canonical": "sales-prepare-sales-call-brief",
+   "dupes": [
+    "sales-prepare-sales-call-brief-2",
+    "sales-prepare-sales-call-brief-3",
+    "sales-prepare-sales-call-brief-4",
+    "sales-prepare-sales-call-brief-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-prioritize-hot-leads",
+   "canonical": "sales-prioritize-hot-leads",
+   "dupes": [
+    "sales-prioritize-hot-leads-2",
+    "sales-prioritize-hot-leads-3",
+    "sales-prioritize-hot-leads-4",
+    "sales-prioritize-hot-leads-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-summarize-weekly-sales",
+   "canonical": "sales-summarize-weekly-sales",
+   "dupes": [
+    "sales-summarize-weekly-sales-2",
+    "sales-summarize-weekly-sales-3",
+    "sales-summarize-weekly-sales-4",
+    "sales-summarize-weekly-sales-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "sales-track-quota-progress",
+   "canonical": "sales-track-quota-progress",
+   "dupes": [
+    "sales-track-quota-progress-2",
+    "sales-track-quota-progress-3",
+    "sales-track-quota-progress-4",
+    "sales-track-quota-progress-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "support-close-resolved-ticket",
+   "canonical": "support-close-resolved-ticket",
+   "dupes": [
+    "support-close-resolved-ticket-2",
+    "support-close-resolved-ticket-3",
+    "support-close-resolved-ticket-4",
+    "support-close-resolved-ticket-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "support-draft-apology-email",
+   "canonical": "support-draft-apology-email",
+   "dupes": [
+    "support-draft-apology-email-2",
+    "support-draft-apology-email-3",
+    "support-draft-apology-email-4",
+    "support-draft-apology-email-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "support-draft-faq-entry",
+   "canonical": "support-draft-faq-entry",
+   "dupes": [
+    "support-draft-faq-entry-2",
+    "support-draft-faq-entry-3",
+    "support-draft-faq-entry-4",
+    "support-draft-faq-entry-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "support-draft-refund-response",
+   "canonical": "support-draft-refund-response",
+   "dupes": [
+    "support-draft-refund-response-2",
+    "support-draft-refund-response-3",
+    "support-draft-refund-response-4",
+    "support-draft-refund-response-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "support-draft-support-reply",
+   "canonical": "support-draft-support-reply",
+   "dupes": [
+    "support-draft-support-reply-2",
+    "support-draft-support-reply-3",
+    "support-draft-support-reply-4",
+    "support-draft-support-reply-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "support-escalate-urgent-ticket",
+   "canonical": "support-escalate-urgent-ticket",
+   "dupes": [
+    "support-escalate-urgent-ticket-2",
+    "support-escalate-urgent-ticket-3",
+    "support-escalate-urgent-ticket-4",
+    "support-escalate-urgent-ticket-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "support-log-bug-report",
+   "canonical": "support-log-bug-report",
+   "dupes": [
+    "support-log-bug-report-2",
+    "support-log-bug-report-3",
+    "support-log-bug-report-4",
+    "support-log-bug-report-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "support-summarize-customer-complaint",
+   "canonical": "support-summarize-customer-complaint",
+   "dupes": [
+    "support-summarize-customer-complaint-2",
+    "support-summarize-customer-complaint-3",
+    "support-summarize-customer-complaint-4",
+    "support-summarize-customer-complaint-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "support-summarize-support-ticket-trends",
+   "canonical": "support-summarize-support-ticket-trends",
+   "dupes": [
+    "support-summarize-support-ticket-trends-2",
+    "support-summarize-support-ticket-trends-3",
+    "support-summarize-support-ticket-trends-4",
+    "support-summarize-support-ticket-trends-5"
+   ],
+   "ambiguous": []
+  },
+  {
+   "base": "support-triage-support-ticket-priority",
+   "canonical": "support-triage-support-ticket-priority",
+   "dupes": [
+    "support-triage-support-ticket-priority-2",
+    "support-triage-support-ticket-priority-3",
+    "support-triage-support-ticket-priority-4",
+    "support-triage-support-ticket-priority-5"
+   ],
+   "ambiguous": []
+  }
+ ],
+ "archived": [
+  "crm-assign-lead-to-rep-2",
+  "crm-assign-lead-to-rep-3",
+  "crm-assign-lead-to-rep-4",
+  "crm-assign-lead-to-rep-5",
+  "crm-export-contacts-csv-2",
+  "crm-export-contacts-csv-3",
+  "crm-export-contacts-csv-4",
+  "crm-export-contacts-csv-5",
+  "crm-find-stale-deals-2",
+  "crm-find-stale-deals-3",
+  "crm-find-stale-deals-4",
+  "crm-find-stale-deals-5",
+  "crm-flag-churn-risk-2",
+  "crm-flag-churn-risk-3",
+  "crm-flag-churn-risk-4",
+  "crm-flag-churn-risk-5",
+  "crm-import-contacts-csv-2",
+  "crm-import-contacts-csv-3",
+  "crm-import-contacts-csv-4",
+  "crm-import-contacts-csv-5",
+  "crm-log-call-notes-2",
+  "crm-log-call-notes-3",
+  "crm-log-call-notes-4",
+  "crm-log-call-notes-5",
+  "crm-log-lead-2",
+  "crm-log-lead-3",
+  "crm-log-lead-4",
+  "crm-log-lead-5",
+  "crm-merge-duplicate-contacts-2",
+  "crm-merge-duplicate-contacts-3",
+  "crm-merge-duplicate-contacts-4",
+  "crm-merge-duplicate-contacts-5",
+  "crm-move-deal-stage-2",
+  "crm-move-deal-stage-3",
+  "crm-move-deal-stage-4",
+  "crm-move-deal-stage-5",
+  "crm-score-lead-2",
+  "crm-score-lead-3",
+  "crm-score-lead-4",
+  "crm-score-lead-5",
+  "crm-segment-customers-by-value-2",
+  "crm-segment-customers-by-value-3",
+  "crm-segment-customers-by-value-4",
+  "crm-segment-customers-by-value-5",
+  "crm-set-follow-up-reminder-2",
+  "crm-set-follow-up-reminder-3",
+  "crm-set-follow-up-reminder-4",
+  "crm-set-follow-up-reminder-5",
+  "crm-summarize-account-history-2",
+  "crm-summarize-account-history-3",
+  "crm-summarize-account-history-4",
+  "crm-summarize-account-history-5",
+  "crm-tag-customer-2",
+  "crm-tag-customer-3",
+  "crm-tag-customer-4",
+  "crm-tag-customer-5",
+  "crm-update-contact-2",
+  "crm-update-contact-3",
+  "crm-update-contact-4",
+  "crm-update-contact-5",
+  "ecommerce-apply-promo-to-cart-2",
+  "ecommerce-apply-promo-to-cart-3",
+  "ecommerce-apply-promo-to-cart-4",
+  "ecommerce-apply-promo-to-cart-5",
+  "ecommerce-calculate-shipping-cost-2",
+  "ecommerce-calculate-shipping-cost-3",
+  "ecommerce-calculate-shipping-cost-4",
+  "ecommerce-calculate-shipping-cost-5",
+  "ecommerce-draft-abandoned-cart-email-2",
+  "ecommerce-draft-abandoned-cart-email-3",
+  "ecommerce-draft-abandoned-cart-email-4",
+  "ecommerce-draft-abandoned-cart-email-5",
+  "ecommerce-draft-product-description-2",
+  "ecommerce-draft-product-description-3",
+  "ecommerce-draft-product-description-4",
+  "ecommerce-draft-product-description-5",
+  "ecommerce-flag-low-stock-sku-2",
+  "ecommerce-flag-low-stock-sku-3",
+  "ecommerce-flag-low-stock-sku-4",
+  "ecommerce-flag-low-stock-sku-5",
+  "ecommerce-process-return-request-2",
+  "ecommerce-process-return-request-3",
+  "ecommerce-process-return-request-4",
+  "ecommerce-process-return-request-5",
+  "ecommerce-summarize-sales-by-product-2",
+  "ecommerce-summarize-sales-by-product-3",
+  "ecommerce-summarize-sales-by-product-4",
+  "ecommerce-summarize-sales-by-product-5",
+  "ecommerce-sync-inventory-across-channels-2",
+  "ecommerce-sync-inventory-across-channels-3",
+  "ecommerce-sync-inventory-across-channels-4",
+  "ecommerce-sync-inventory-across-channels-5",
+  "ecommerce-track-order-status-2",
+  "ecommerce-track-order-status-3",
+  "ecommerce-track-order-status-4",
+  "ecommerce-track-order-status-5",
+  "ecommerce-update-product-listing-2",
+  "ecommerce-update-product-listing-3",
+  "ecommerce-update-product-listing-4",
+  "ecommerce-update-product-listing-5",
+  "finance-build-simple-financial-model-2",
+  "finance-build-simple-financial-model-3",
+  "finance-build-simple-financial-model-4",
+  "finance-build-simple-financial-model-5",
+  "finance-calculate-break-even-point-2",
+  "finance-calculate-break-even-point-3",
+  "finance-calculate-break-even-point-4",
+  "finance-calculate-break-even-point-5",
+  "finance-calculate-burn-rate-2",
+  "finance-calculate-burn-rate-3",
+  "finance-calculate-burn-rate-4",
+  "finance-calculate-burn-rate-5",
+  "finance-categorize-expense-2",
+  "finance-categorize-expense-3",
+  "finance-categorize-expense-4",
+  "finance-categorize-expense-5",
+  "finance-draft-investor-update-2",
+  "finance-draft-investor-update-3",
+  "finance-draft-investor-update-4",
+  "finance-draft-investor-update-5",
+  "finance-estimate-quarterly-tax-2",
+  "finance-estimate-quarterly-tax-3",
+  "finance-estimate-quarterly-tax-4",
+  "finance-estimate-quarterly-tax-5",
+  "finance-flag-unusual-transaction-2",
+  "finance-flag-unusual-transaction-3",
+  "finance-flag-unusual-transaction-4",
+  "finance-flag-unusual-transaction-5",
+  "finance-forecast-cash-flow-2",
+  "finance-forecast-cash-flow-3",
+  "finance-forecast-cash-flow-4",
+  "finance-forecast-cash-flow-5",
+  "finance-generate-p&l-summary-2",
+  "finance-generate-p&l-summary-3",
+  "finance-generate-p&l-summary-4",
+  "finance-generate-p&l-summary-5",
+  "finance-prepare-expense-report-2",
+  "finance-prepare-expense-report-3",
+  "finance-prepare-expense-report-4",
+  "finance-prepare-expense-report-5",
+  "finance-reconcile-bank-statement-2",
+  "finance-reconcile-bank-statement-3",
+  "finance-reconcile-bank-statement-4",
+  "finance-reconcile-bank-statement-5",
+  "finance-summarize-monthly-spend-by-category-2",
+  "finance-summarize-monthly-spend-by-category-3",
+  "finance-summarize-monthly-spend-by-category-4",
+  "finance-summarize-monthly-spend-by-category-5",
+  "finance-track-accounts-payable-2",
+  "finance-track-accounts-payable-3",
+  "finance-track-accounts-payable-4",
+  "finance-track-accounts-payable-5",
+  "finance-track-accounts-receivable-2",
+  "finance-track-accounts-receivable-3",
+  "finance-track-accounts-receivable-4",
+  "finance-track-accounts-receivable-5",
+  "finance-track-budget-vs-actual-2",
+  "finance-track-budget-vs-actual-3",
+  "finance-track-budget-vs-actual-4",
+  "finance-track-budget-vs-actual-5",
+  "hr-calculate-payroll-summary-2",
+  "hr-calculate-payroll-summary-3",
+  "hr-calculate-payroll-summary-4",
+  "hr-calculate-payroll-summary-5",
+  "hr-draft-job-posting-2",
+  "hr-draft-job-posting-3",
+  "hr-draft-job-posting-4",
+  "hr-draft-job-posting-5",
+  "hr-draft-offer-letter-2",
+  "hr-draft-offer-letter-3",
+  "hr-draft-offer-letter-4",
+  "hr-draft-offer-letter-5",
+  "hr-draft-performance-review-notes-2",
+  "hr-draft-performance-review-notes-3",
+  "hr-draft-performance-review-notes-4",
+  "hr-draft-performance-review-notes-5",
+  "hr-draft-termination-checklist-2",
+  "hr-draft-termination-checklist-3",
+  "hr-draft-termination-checklist-4",
+  "hr-draft-termination-checklist-5",
+  "hr-onboard-checklist-2",
+  "hr-onboard-checklist-3",
+  "hr-onboard-checklist-4",
+  "hr-onboard-checklist-5",
+  "hr-schedule-interview-2",
+  "hr-schedule-interview-3",
+  "hr-schedule-interview-4",
+  "hr-schedule-interview-5",
+  "hr-screen-resume-summary-2",
+  "hr-screen-resume-summary-3",
+  "hr-screen-resume-summary-4",
+  "hr-screen-resume-summary-5",
+  "hr-track-pto-request-2",
+  "hr-track-pto-request-3",
+  "hr-track-pto-request-4",
+  "hr-track-pto-request-5",
+  "hr-update-employee-handbook-note-2",
+  "hr-update-employee-handbook-note-3",
+  "hr-update-employee-handbook-note-4",
+  "hr-update-employee-handbook-note-5",
+  "invoicing-apply-discount-to-invoice-2",
+  "invoicing-apply-discount-to-invoice-3",
+  "invoicing-apply-discount-to-invoice-4",
+  "invoicing-apply-discount-to-invoice-5",
+  "invoicing-apply-late-fee-2",
+  "invoicing-apply-late-fee-3",
+  "invoicing-apply-late-fee-4",
+  "invoicing-apply-late-fee-5",
+  "invoicing-bulk-invoice-customers-2",
+  "invoicing-bulk-invoice-customers-3",
+  "invoicing-bulk-invoice-customers-4",
+  "invoicing-bulk-invoice-customers-5",
+  "invoicing-calculate-overdue-balance-2",
+  "invoicing-calculate-overdue-balance-3",
+  "invoicing-calculate-overdue-balance-4",
+  "invoicing-calculate-overdue-balance-5",
+  "invoicing-create-invoice-2",
+  "invoicing-create-invoice-3",
+  "invoicing-create-invoice-4",
+  "invoicing-create-invoice-5",
+  "invoicing-email-invoice-pdf-2",
+  "invoicing-email-invoice-pdf-3",
+  "invoicing-email-invoice-pdf-4",
+  "invoicing-email-invoice-pdf-5",
+  "invoicing-export-invoices-to-csv-2",
+  "invoicing-export-invoices-to-csv-3",
+  "invoicing-export-invoices-to-csv-4",
+  "invoicing-export-invoices-to-csv-5",
+  "invoicing-generate-credit-note-2",
+  "invoicing-generate-credit-note-3",
+  "invoicing-generate-credit-note-4",
+  "invoicing-generate-credit-note-5",
+  "invoicing-generate-recurring-invoice-2",
+  "invoicing-generate-recurring-invoice-3",
+  "invoicing-generate-recurring-invoice-4",
+  "invoicing-generate-recurring-invoice-5",
+  "invoicing-generate-tax-summary-2",
+  "invoicing-generate-tax-summary-3",
+  "invoicing-generate-tax-summary-4",
+  "invoicing-generate-tax-summary-5",
+  "invoicing-mark-invoice-paid-2",
+  "invoicing-mark-invoice-paid-3",
+  "invoicing-mark-invoice-paid-4",
+  "invoicing-mark-invoice-paid-5",
+  "invoicing-match-payment-to-invoice-2",
+  "invoicing-match-payment-to-invoice-3",
+  "invoicing-match-payment-to-invoice-4",
+  "invoicing-match-payment-to-invoice-5",
+  "invoicing-reconcile-invoice-ledger-2",
+  "invoicing-reconcile-invoice-ledger-3",
+  "invoicing-reconcile-invoice-ledger-4",
+  "invoicing-reconcile-invoice-ledger-5",
+  "invoicing-send-invoice-reminder-2",
+  "invoicing-send-invoice-reminder-3",
+  "invoicing-send-invoice-reminder-4",
+  "invoicing-send-invoice-reminder-5",
+  "invoicing-void-invoice-2",
+  "invoicing-void-invoice-3",
+  "invoicing-void-invoice-4",
+  "invoicing-void-invoice-5",
+  "legal_admin-draft-basic-service-agreement-outline-2",
+  "legal_admin-draft-basic-service-agreement-outline-3",
+  "legal_admin-draft-basic-service-agreement-outline-4",
+  "legal_admin-draft-basic-service-agreement-outline-5",
+  "legal_admin-draft-data-request-response-template-2",
+  "legal_admin-draft-data-request-response-template-3",
+  "legal_admin-draft-data-request-response-template-4",
+  "legal_admin-draft-data-request-response-template-5",
+  "legal_admin-draft-nda-summary-review-2",
+  "legal_admin-draft-nda-summary-review-3",
+  "legal_admin-draft-nda-summary-review-4",
+  "legal_admin-draft-nda-summary-review-5",
+  "legal_admin-log-compliance-checklist-item-2",
+  "legal_admin-log-compliance-checklist-item-3",
+  "legal_admin-log-compliance-checklist-item-4",
+  "legal_admin-log-compliance-checklist-item-5",
+  "legal_admin-summarize-contract-key-terms-2",
+  "legal_admin-summarize-contract-key-terms-3",
+  "legal_admin-summarize-contract-key-terms-4",
+  "legal_admin-summarize-contract-key-terms-5",
+  "legal_admin-track-contract-renewal-date-2",
+  "legal_admin-track-contract-renewal-date-3",
+  "legal_admin-track-contract-renewal-date-4",
+  "legal_admin-track-contract-renewal-date-5",
+  "marketing-analyze-campaign-performance-2",
+  "marketing-analyze-campaign-performance-3",
+  "marketing-analyze-campaign-performance-4",
+  "marketing-analyze-campaign-performance-5",
+  "marketing-create-promo-discount-code-2",
+  "marketing-create-promo-discount-code-3",
+  "marketing-create-promo-discount-code-4",
+  "marketing-create-promo-discount-code-5",
+  "marketing-draft-press-release-2",
+  "marketing-draft-press-release-3",
+  "marketing-draft-press-release-4",
+  "marketing-draft-press-release-5",
+  "marketing-draft-product-launch-plan-2",
+  "marketing-draft-product-launch-plan-3",
+  "marketing-draft-product-launch-plan-4",
+  "marketing-draft-product-launch-plan-5",
+  "marketing-draft-social-post-2",
+  "marketing-draft-social-post-3",
+  "marketing-draft-social-post-4",
+  "marketing-draft-social-post-5",
+  "marketing-generate-ad-copy-variants-2",
+  "marketing-generate-ad-copy-variants-3",
+  "marketing-generate-ad-copy-variants-4",
+  "marketing-generate-ad-copy-variants-5",
+  "marketing-plan-content-calendar-2",
+  "marketing-plan-content-calendar-3",
+  "marketing-plan-content-calendar-4",
+  "marketing-plan-content-calendar-5",
+  "marketing-plan-webinar-agenda-2",
+  "marketing-plan-webinar-agenda-3",
+  "marketing-plan-webinar-agenda-4",
+  "marketing-plan-webinar-agenda-5",
+  "marketing-schedule-newsletter-2",
+  "marketing-schedule-newsletter-3",
+  "marketing-schedule-newsletter-4",
+  "marketing-schedule-newsletter-5",
+  "marketing-segment-email-list-2",
+  "marketing-segment-email-list-3",
+  "marketing-segment-email-list-4",
+  "marketing-segment-email-list-5",
+  "marketing-suggest-seo-keywords-2",
+  "marketing-suggest-seo-keywords-3",
+  "marketing-suggest-seo-keywords-4",
+  "marketing-suggest-seo-keywords-5",
+  "marketing-summarize-competitor-marketing-2",
+  "marketing-summarize-competitor-marketing-3",
+  "marketing-summarize-competitor-marketing-4",
+  "marketing-summarize-competitor-marketing-5",
+  "marketing-write-customer-testimonial-request-2",
+  "marketing-write-customer-testimonial-request-3",
+  "marketing-write-customer-testimonial-request-4",
+  "marketing-write-customer-testimonial-request-5",
+  "marketing-write-email-campaign-2",
+  "marketing-write-email-campaign-3",
+  "marketing-write-email-campaign-4",
+  "marketing-write-email-campaign-5",
+  "marketing-write-landing-page-copy-2",
+  "marketing-write-landing-page-copy-3",
+  "marketing-write-landing-page-copy-4",
+  "marketing-write-landing-page-copy-5",
+  "operations-assign-task-to-team-member-2",
+  "operations-assign-task-to-team-member-3",
+  "operations-assign-task-to-team-member-4",
+  "operations-assign-task-to-team-member-5",
+  "operations-audit-process-checklist-2",
+  "operations-audit-process-checklist-3",
+  "operations-audit-process-checklist-4",
+  "operations-audit-process-checklist-5",
+  "operations-coordinate-shipment-tracking-2",
+  "operations-coordinate-shipment-tracking-3",
+  "operations-coordinate-shipment-tracking-4",
+  "operations-coordinate-shipment-tracking-5",
+  "operations-draft-policy-update-memo-2",
+  "operations-draft-policy-update-memo-3",
+  "operations-draft-policy-update-memo-4",
+  "operations-draft-policy-update-memo-5",
+  "operations-draft-sop-document-2",
+  "operations-draft-sop-document-3",
+  "operations-draft-sop-document-4",
+  "operations-draft-sop-document-5",
+  "operations-draft-vendor-email-2",
+  "operations-draft-vendor-email-3",
+  "operations-draft-vendor-email-4",
+  "operations-draft-vendor-email-5",
+  "operations-generate-status-report-2",
+  "operations-generate-status-report-3",
+  "operations-generate-status-report-4",
+  "operations-generate-status-report-5",
+  "operations-log-incident-report-2",
+  "operations-log-incident-report-3",
+  "operations-log-incident-report-4",
+  "operations-log-incident-report-5",
+  "operations-manage-inventory-count-2",
+  "operations-manage-inventory-count-3",
+  "operations-manage-inventory-count-4",
+  "operations-manage-inventory-count-5",
+  "operations-onboard-new-employee-checklist-2",
+  "operations-onboard-new-employee-checklist-3",
+  "operations-onboard-new-employee-checklist-4",
+  "operations-onboard-new-employee-checklist-5",
+  "operations-plan-weekly-team-standup-agenda-2",
+  "operations-plan-weekly-team-standup-agenda-3",
+  "operations-plan-weekly-team-standup-agenda-4",
+  "operations-plan-weekly-team-standup-agenda-5",
+  "operations-reorder-low-stock-item-2",
+  "operations-reorder-low-stock-item-3",
+  "operations-reorder-low-stock-item-4",
+  "operations-reorder-low-stock-item-5",
+  "operations-schedule-team-meeting-2",
+  "operations-schedule-team-meeting-3",
+  "operations-schedule-team-meeting-4",
+  "operations-schedule-team-meeting-5",
+  "operations-track-kpi-dashboard-update-2",
+  "operations-track-kpi-dashboard-update-3",
+  "operations-track-kpi-dashboard-update-4",
+  "operations-track-kpi-dashboard-update-5",
+  "operations-track-project-milestone-2",
+  "operations-track-project-milestone-3",
+  "operations-track-project-milestone-4",
+  "operations-track-project-milestone-5",
+  "sales-build-sales-proposal-2",
+  "sales-build-sales-proposal-3",
+  "sales-build-sales-proposal-4",
+  "sales-build-sales-proposal-5",
+  "sales-build-sales-sequence-2",
+  "sales-build-sales-sequence-3",
+  "sales-build-sales-sequence-4",
+  "sales-build-sales-sequence-5",
+  "sales-calculate-deal-discount-2",
+  "sales-calculate-deal-discount-3",
+  "sales-calculate-deal-discount-4",
+  "sales-calculate-deal-discount-5",
+  "sales-compare-competitor-pricing-2",
+  "sales-compare-competitor-pricing-3",
+  "sales-compare-competitor-pricing-4",
+  "sales-compare-competitor-pricing-5",
+  "sales-draft-cold-outreach-email-2",
+  "sales-draft-cold-outreach-email-3",
+  "sales-draft-cold-outreach-email-4",
+  "sales-draft-cold-outreach-email-5",
+  "sales-draft-contract-summary-2",
+  "sales-draft-contract-summary-3",
+  "sales-draft-contract-summary-4",
+  "sales-draft-contract-summary-5",
+  "sales-draft-renewal-email-2",
+  "sales-draft-renewal-email-3",
+  "sales-draft-renewal-email-4",
+  "sales-draft-renewal-email-5",
+  "sales-follow-up-on-quote-2",
+  "sales-follow-up-on-quote-3",
+  "sales-follow-up-on-quote-4",
+  "sales-follow-up-on-quote-5",
+  "sales-forecast-pipeline-revenue-2",
+  "sales-forecast-pipeline-revenue-3",
+  "sales-forecast-pipeline-revenue-4",
+  "sales-forecast-pipeline-revenue-5",
+  "sales-identify-upsell-opportunity-2",
+  "sales-identify-upsell-opportunity-3",
+  "sales-identify-upsell-opportunity-4",
+  "sales-identify-upsell-opportunity-5",
+  "sales-log-objection-handling-notes-2",
+  "sales-log-objection-handling-notes-3",
+  "sales-log-objection-handling-notes-4",
+  "sales-log-objection-handling-notes-5",
+  "sales-prepare-sales-call-brief-2",
+  "sales-prepare-sales-call-brief-3",
+  "sales-prepare-sales-call-brief-4",
+  "sales-prepare-sales-call-brief-5",
+  "sales-prioritize-hot-leads-2",
+  "sales-prioritize-hot-leads-3",
+  "sales-prioritize-hot-leads-4",
+  "sales-prioritize-hot-leads-5",
+  "sales-summarize-weekly-sales-2",
+  "sales-summarize-weekly-sales-3",
+  "sales-summarize-weekly-sales-4",
+  "sales-summarize-weekly-sales-5",
+  "sales-track-quota-progress-2",
+  "sales-track-quota-progress-3",
+  "sales-track-quota-progress-4",
+  "sales-track-quota-progress-5",
+  "support-close-resolved-ticket-2",
+  "support-close-resolved-ticket-3",
+  "support-close-resolved-ticket-4",
+  "support-close-resolved-ticket-5",
+  "support-draft-apology-email-2",
+  "support-draft-apology-email-3",
+  "support-draft-apology-email-4",
+  "support-draft-apology-email-5",
+  "support-draft-faq-entry-2",
+  "support-draft-faq-entry-3",
+  "support-draft-faq-entry-4",
+  "support-draft-faq-entry-5",
+  "support-draft-refund-response-2",
+  "support-draft-refund-response-3",
+  "support-draft-refund-response-4",
+  "support-draft-refund-response-5",
+  "support-draft-support-reply-2",
+  "support-draft-support-reply-3",
+  "support-draft-support-reply-4",
+  "support-draft-support-reply-5",
+  "support-escalate-urgent-ticket-2",
+  "support-escalate-urgent-ticket-3",
+  "support-escalate-urgent-ticket-4",
+  "support-escalate-urgent-ticket-5",
+  "support-log-bug-report-2",
+  "support-log-bug-report-3",
+  "support-log-bug-report-4",
+  "support-log-bug-report-5",
+  "support-summarize-customer-complaint-2",
+  "support-summarize-customer-complaint-3",
+  "support-summarize-customer-complaint-4",
+  "support-summarize-customer-complaint-5",
+  "support-summarize-support-ticket-trends-2",
+  "support-summarize-support-ticket-trends-3",
+  "support-summarize-support-ticket-trends-4",
+  "support-summarize-support-ticket-trends-5",
+  "support-triage-support-ticket-priority-2",
+  "support-triage-support-ticket-priority-3",
+  "support-triage-support-ticket-priority-4",
+  "support-triage-support-ticket-priority-5"
+ ],
+ "moved": 504,
+ "skippedAmbiguous": [],
+ "remainingActive": 126
+}

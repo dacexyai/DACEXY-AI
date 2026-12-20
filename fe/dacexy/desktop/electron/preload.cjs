@@ -1,0 +1,46 @@
+const { contextBridge, ipcRenderer } = require("electron");
+contextBridge.exposeInMainWorld("dacexy", {
+  qaMode: process.env.DACEXY_QA_MODE === "1",
+  version: process.env["npm_package_version"] || "1.1.3",
+  platform: process.platform,
+  electron: process.versions.electron,
+  chrome: process.versions.chrome,
+  node: process.versions.node,
+  getBackendConfig: () => ipcRenderer.invoke("dacexy:backend-config"),
+  devPowerShell: (command) => ipcRenderer.invoke("dacexy:dev-powershell", command),
+  hostedAi: {
+    enable: (payload) => ipcRenderer.invoke("dacexy:hosted-ai-enable", payload),
+    disable: () => ipcRenderer.invoke("dacexy:hosted-ai-disable"),
+    status: () => ipcRenderer.invoke("dacexy:hosted-ai-status"),
+  },
+  setup: {
+    status: () => ipcRenderer.invoke("dacexy:setup-status"),
+    validateKey: (key) => ipcRenderer.invoke("dacexy:setup-validate-key", key),
+    saveKey: (key) => ipcRenderer.invoke("dacexy:setup-save-key", key),
+  },
+  permissions: { get: () => ipcRenderer.invoke("dacexy:permissions-get"), grant: (scope) => ipcRenderer.invoke("dacexy:permissions-grant", scope), revoke: (scope) => ipcRenderer.invoke("dacexy:permissions-revoke", scope) },
+  automations: { list: () => ipcRenderer.invoke("dacexy:automations-list"), create: (spec) => ipcRenderer.invoke("dacexy:automations-create", spec), remove: (id) => ipcRenderer.invoke("dacexy:automations-delete", id), results: () => ipcRenderer.invoke("dacexy:automations-results"), onResult: (cb) => { const l = (_e, result) => cb(result); ipcRenderer.on("dacexy:automation-result", l); return () => ipcRenderer.removeListener("dacexy:automation-result", l); }, run: (id) => ipcRenderer.invoke("dacexy:automations-run", id), enable: (id) => ipcRenderer.invoke("dacexy:automations-enable", id), disable: (id) => ipcRenderer.invoke("dacexy:automations-disable", id),
+    edit: (spec) => ipcRenderer.invoke("dacexy:automations-edit", spec) },
+  execApprovals: {
+    resolve: (id, decision) => ipcRenderer.invoke("dacexy:exec-approval-resolve", id, decision),
+    onRequest: (cb) => { const l = (_e, item) => cb(item); ipcRenderer.on("dacexy:exec-approval", l); return () => ipcRenderer.removeListener("dacexy:exec-approval", l); },
+    onResolved: (cb) => { const l = (_e, item) => cb(item); ipcRenderer.on("dacexy:exec-approval-resolved", l); return () => ipcRenderer.removeListener("dacexy:exec-approval-resolved", l); },
+  },
+  tasks: { list: () => ipcRenderer.invoke("dacexy:tasks-list"), cancel: (lookup) => ipcRenderer.invoke("dacexy:tasks-cancel", lookup) },
+  flows: { list: () => ipcRenderer.invoke("dacexy:flows-list"), cancel: (lookup) => ipcRenderer.invoke("dacexy:flows-cancel", lookup) },
+  integrations: {
+    status: () => ipcRenderer.invoke("dacexy:integrations-status"),
+    refresh: () => ipcRenderer.invoke("dacexy:integrations-refresh"),
+    setupChannel: (channel, token) => ipcRenderer.invoke("dacexy:channel-setup", { channel, token }),
+    onUpdated: (cb) => { const l = (_e, s) => cb(s); ipcRenderer.on("dacexy:integrations-status", l); return () => ipcRenderer.removeListener("dacexy:integrations-status", l); },
+  },
+  openclaw: {
+    connect: (url) => ipcRenderer.invoke("dacexy:openclaw-connect", url),
+    disconnect: () => ipcRenderer.invoke("dacexy:openclaw-disconnect"),
+    status: () => ipcRenderer.invoke("dacexy:openclaw-status"),
+    send: (text, sessionKey) => ipcRenderer.invoke("dacexy:openclaw-send", text, sessionKey),
+    cancel: (sessionKey) => ipcRenderer.invoke("dacexy:openclaw-cancel", sessionKey),
+    onStatus: (cb) => { const l = (_e, state) => cb(state); ipcRenderer.on("dacexy:openclaw-status", l); return () => ipcRenderer.removeListener("dacexy:openclaw-status", l); },
+    onProgress: (cb) => { const l = (_e, state) => cb(state); ipcRenderer.on("dacexy:agent-progress", l); return () => ipcRenderer.removeListener("dacexy:agent-progress", l); },
+  },
+});
